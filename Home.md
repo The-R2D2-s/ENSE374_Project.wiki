@@ -1,0 +1,23 @@
+Welcome to the ENSE374_Project wiki!
+
+## Members
+Nikita Khavronin
+
+Nisarg Shah
+
+Mayank Vashisht
+
+## GitHub
+https://github.com/The-R2D2-s/ENSE374_Project
+
+## Proposed project
+A movie database/message board with a community aspect focused on a post-secondary clientele.
+
+## Project background
+A movie database with all the information you might need for upcoming movies like release dates, what streaming services it will be on, trailers, etc. Users will be asked to sign up for an account. They will be able to rate and review movies/Tv shows and the said reviews will be sorted according to the user's classes/faculty/school. There can also be a message board where the users will be able to engage with their peers. This service will allow the users to see what is popular with their peers and engage in (hopefully) productive discourse. There will be a tab with the latest industry news. 
+
+Business need/opportunity
+There are a lot of services that act as movie/TV show databases which will let you review a movie. There are a lot of services that will tell you what streaming service a media is on. But no one serves the most important media consuming demographic specifically. Our web-app will fill that void. Students will be able to easily find out their peers enjoy. Instead of reading a rating/review by anyone and everyone, they will be able to zoom in on what people their age, people with the same academic interest as them enjoy and share their opinions in a more personal environment.
+
+## Vlogs
+https://youtu.be/im5dwunNnZc 
