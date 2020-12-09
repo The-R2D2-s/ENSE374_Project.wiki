@@ -40,3 +40,7 @@ Vlog #3 https://youtu.be/AAc53253amo
 [R2D2's Project Stakeholder Analysis](https://github.com/The-R2D2-s/ENSE374_Project/blob/main/R2D2's%20Stakeholder%20Analysis.docx?raw=true)
 
 [R2D2's Project Activity 3 Files](https://github.com/The-R2D2-s/ENSE374_Project/raw/main/Activity%203%20Files.zip)
+
+[R2D2s Project Presentation](https://github.com/The-R2D2-s/ENSE374_Project/blob/main/R2D2s%20presentation.pptx)
+
+[R2D2s Project Report](https://github.com/The-R2D2-s/ENSE374_Project/blob/main/The%20R2d2s%20Project%20Report.pdf)
